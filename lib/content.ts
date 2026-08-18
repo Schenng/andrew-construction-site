@@ -7,7 +7,8 @@ export const business = {
   phone: "(555) 123-4567",
   phoneHref: "tel:+15551234567",
   email: "andrew@andrewscontracting.com",
-  serviceArea: "Serving the greater metro area and surrounding communities",
+  serviceArea:
+    "Based in Lincoln, Ontario — serving Beamsville, Vineland, Jordan, and the greater Niagara Region",
   hours: [
     { days: "Monday – Friday", time: "7:00 AM – 6:00 PM" },
     { days: "Saturday", time: "8:00 AM – 2:00 PM" },
@@ -88,35 +89,35 @@ export const testimonials: Testimonial[] = [
     quote:
       "Andrew remodeled our entire kitchen and it came out better than we imagined. He was on time every single day, kept the site clean, and finished on budget. We've already recommended him to three neighbors.",
     name: "Sarah M.",
-    location: "Maplewood",
+    location: "Beamsville",
     project: "Kitchen remodel",
   },
   {
     quote:
       "Our water heater died on a Sunday night and Andrew was at our door within the hour. Fair price, fast work, and he walked me through everything he did. That's the kind of service you don't find anymore.",
     name: "James & Rita T.",
-    location: "Oak Hill",
+    location: "Vineland",
     project: "Emergency water heater replacement",
   },
   {
     quote:
       "We hired Andrew to build a detached garage and he handled everything — permits, concrete, framing, electrical coordination. Zero headaches for us. It's rock solid and looks fantastic.",
     name: "Dave K.",
-    location: "Riverside",
+    location: "Jordan Station",
     project: "Detached garage build",
   },
   {
     quote:
       "Honest, skilled, and dependable. Andrew fixed a leak two other plumbers couldn't find, and charged less than either of their quotes. He's our first call for anything house-related now.",
     name: "Priya S.",
-    location: "Cedar Falls",
+    location: "Grimsby",
     project: "Leak detection & repair",
   },
   {
     quote:
       "The basement Andrew finished for us added a whole new living space to our home. Great communication from the first estimate to the final walkthrough. True professional.",
     name: "Mike & Jenna L.",
-    location: "Maplewood",
+    location: "St. Catharines",
     project: "Basement finishing",
   },
 ];
@@ -125,7 +126,7 @@ export const about = {
   heading: "Built on hard work and honest service",
   story: [
     `Andrew has been working with his hands for as long as he can remember. After ${business.yearsInBusiness} years in the trades — starting as an apprentice plumber and working his way up through residential construction — he founded Andrew's Contracting to do things the way he believes they should be done: honest quotes, quality workmanship, and treating every home like it's his own.`,
-    "Today, Andrew handles projects of every size across the metro area, from emergency pipe repairs to full home renovations. Most of his business comes from repeat customers and word of mouth — and he works hard to keep it that way.",
+    "Based in Lincoln, Ontario, Andrew handles projects of every size across the Niagara Region — from emergency pipe repairs to full home renovations. Most of his business comes from repeat customers and word of mouth, and he works hard to keep it that way.",
   ],
   values: [
     {

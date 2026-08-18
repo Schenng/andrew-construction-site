@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { business, services, testimonials } from "@/lib/content";
 import ServiceCard from "@/components/ServiceCard";
@@ -16,8 +17,18 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-slate-900 text-white">
-        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
+      <section className="relative bg-slate-900 text-white">
+        <Image
+          src="/hero.jpg"
+          alt="Home renovation in progress with framing and tools"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+        {/* Dark overlay so the hero text stays readable over the bright photo */}
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-900/95 via-slate-900/80 to-slate-900/40" />
+        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28">
           <p className="mb-3 font-semibold uppercase tracking-wide text-amber-400">
             Contracting · Plumbing · Construction
           </p>
