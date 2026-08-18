@@ -5,7 +5,7 @@ import CtaBanner from "@/components/CtaBanner";
 
 export const metadata: Metadata = {
   title: "Testimonials",
-  description: `See what customers say about ${business.name} — trusted for contracting, plumbing, and construction across the metro area.`,
+  description: `See what customers say about ${business.name} — trusted for contracting, plumbing, and construction across the Niagara Region.`,
 };
 
 export default function TestimonialsPage() {

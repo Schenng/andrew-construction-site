@@ -5,7 +5,7 @@ A simple marketing website for Andrew's contracting, plumbing, and construction 
 ## Pages
 
 - `/` — Home (hero, services overview, featured testimonials)
-- `/about` — About Us
+- `/team` — Team (Andrew & Alisha)
 - `/services` — Services (contracting, plumbing, construction)
 - `/testimonials` — Customer testimonials
 - `/contact` — Contact details, service area, and hours
@@ -14,7 +14,7 @@ A simple marketing website for Andrew's contracting, plumbing, and construction 
 
 **All text on the site lives in one file: [`lib/content.ts`](lib/content.ts).**
 
-Update the business name, phone number, email, hours, service descriptions, testimonials, and about copy there — no need to touch any other file. The current content is placeholder copy; replace it with Andrew's real details before launching (especially `phone`, `phoneHref`, and `email`).
+Update the business name, phone number, email, hours, service descriptions, testimonials, and team copy there — no need to touch any other file. The current content is placeholder copy; replace it with Andrew's real details before launching (especially `phone`, `phoneHref`, and `email`).
 
 ## Running locally
 
