@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { business, services, testimonials } from "@/lib/content";
+import { business, services, team, testimonials } from "@/lib/content";
+import TeamMemberCard from "@/components/TeamMemberCard";
+import TestimonialCarousel from "@/components/TestimonialCarousel";
 import ServiceCard from "@/components/ServiceCard";
-import TestimonialCard from "@/components/TestimonialCard";
 import CtaBanner from "@/components/CtaBanner";
 import { PhoneIcon, ShieldIcon, ClockIcon, CheckIcon } from "@/components/icons";
 
@@ -87,16 +88,35 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Featured testimonials */}
+      {/* Team */}
       <section className="bg-slate-50 py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <h2 className="text-center text-3xl font-bold text-slate-900">
+            Our Team
+          </h2>
+          <p className="mx-auto mt-3 max-w-2xl text-center text-slate-600">
+            Owner-operated by Andrew and Alisha — the two people behind every
+            estimate, every schedule, and every job site.
+          </p>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {team.members.map((member) => (
+              <TeamMemberCard key={member.name} member={member} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials carousel */}
+      <section className="bg-slate-100 py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h2 className="text-center text-3xl font-bold text-slate-900">
             What Our Customers Say
           </h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {testimonials.slice(0, 2).map((t) => (
-              <TestimonialCard key={t.name} testimonial={t} />
-            ))}
+          <p className="mx-auto mt-3 max-w-2xl text-center text-slate-600">
+            Real projects from real customers across the Niagara Region.
+          </p>
+          <div className="mt-10">
+            <TestimonialCarousel testimonials={testimonials} />
           </div>
           <div className="mt-8 text-center">
             <Link
