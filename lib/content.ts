@@ -89,30 +89,12 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "Andrew took our kitchen down to the studs and gave us a bright, open space with a quartz waterfall island we can't stop showing off. On time every single day, kept the site clean, and finished on budget. We've already recommended him to three neighbors.",
-    name: "Sarah M.",
-    location: "Beamsville",
-    project: "Kitchen renovation",
-    image: "/home-reno.jpg",
-    imageAlt: "Renovated kitchen with quartz waterfall island and open shelving",
-  },
-  {
-    quote:
-      "Our old boiler gave out in the middle of January and Andrew had a new system piped in within days. Every valve and pump is labelled, the mechanical room has never looked so tidy, and the house heats evenly for the first time in years.",
-    name: "James & Rita T.",
-    location: "Vineland",
-    project: "Boiler & heating system replacement",
-    image: "/plumbing.jpg",
-    imageAlt: "Boiler room with new heating pipes, circulator pumps, and valves",
-  },
-  {
-    quote:
-      "Andrew boarded, taped, and mudded our entire workshop garage in under a week. The seams are invisible, the ceiling is dead flat around the steel beam, and it was paint-ready exactly when he promised.",
-    name: "Dave K.",
-    location: "Jordan Station",
-    project: "Garage drywall installation",
-    image: "/drywall.avif",
-    imageAlt: "Garage interior with freshly installed and taped drywall",
+      "Our main-floor addition went from foundation to fully framed faster than we thought possible. Straight walls, engineered joists, even the arched doorways we asked for — the framing crew other trades compliment is Andrew's.",
+    name: "Mike & Jenna L.",
+    location: "St. Catharines",
+    project: "Home addition framing",
+    image: "/framing-2.avif",
+    imageAlt: "New home addition fully framed with engineered floor joists and arched doorways",
   },
   {
     quote:
@@ -125,12 +107,30 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "Our main-floor addition went from foundation to fully framed faster than we thought possible. Straight walls, engineered joists, even the arched doorways we asked for — the framing crew other trades compliment is Andrew's.",
-    name: "Mike & Jenna L.",
-    location: "St. Catharines",
-    project: "Home addition framing",
-    image: "/framing-2.avif",
-    imageAlt: "New home addition fully framed with engineered floor joists and arched doorways",
+      "Andrew boarded, taped, and mudded our entire workshop garage in under a week. The seams are invisible, the ceiling is dead flat around the steel beam, and it was paint-ready exactly when he promised.",
+    name: "Dave K.",
+    location: "Jordan Station",
+    project: "Garage drywall installation",
+    image: "/drywall.avif",
+    imageAlt: "Garage interior with freshly installed and taped drywall",
+  },
+  {
+    quote:
+      "Our old boiler gave out in the middle of January and Andrew had a new system piped in within days. Every valve and pump is labelled, the mechanical room has never looked so tidy, and the house heats evenly for the first time in years.",
+    name: "James & Rita T.",
+    location: "Vineland",
+    project: "Boiler & heating system replacement",
+    image: "/plumbing.jpg",
+    imageAlt: "Boiler room with new heating pipes, circulator pumps, and valves",
+  },
+  {
+    quote:
+      "Andrew took our kitchen down to the studs and gave us a bright, open space with a quartz waterfall island we can't stop showing off. On time every single day, kept the site clean, and finished on budget. We've already recommended him to three neighbors.",
+    name: "Sarah M.",
+    location: "Beamsville",
+    project: "Kitchen renovation",
+    image: "/home-reno.jpg",
+    imageAlt: "Renovated kitchen with quartz waterfall island and open shelving",
   },
 ];
 
